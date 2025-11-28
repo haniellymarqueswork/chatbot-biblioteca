@@ -12,10 +12,10 @@ export default function Chatbot() {
     setMessages([...messages, newMessage]);
     setInput("");
 
-   //chamar backende em node futuramente
+   //chamar backend em node futuramente
     const botResponse = {
       sender: "bot",
-      text: "Olá! Eu sou o chatbot da biblioteca 👋",
+      text: "Olá! Eu sou o chatbot da biblioteca. Como posso te ajudar hoje?",
     };
 
      setMessages((prev) => [...prev, botResponse]);
@@ -34,7 +34,7 @@ export default function Chatbot() {
               ...styles.message,
               alignSelf: msg.sender === "user" ? "flex-end" : "flex-start",
               background:
-                msg.sender === "user" ? "#aee2ff" : "#e6e6e6",
+                msg.sender === "user" ? "#096292ff" : "#b91919ff",
             }}
           >
             {msg.text}
@@ -61,24 +61,28 @@ export default function Chatbot() {
 
 const styles = {
   container: {
-    width: "400px",
+    width: "700px",
     margin: "0 auto",
     marginTop: "40px",
     padding: "20px",
-    border: "1px solid #ccc",
+    border: "1px solid #ffffffff",
     borderRadius: "8px",
     fontFamily: "Arial",
+   
   },
+
+
   chatBox: {
-    height: "300px",
+    height: "400px",
     overflowY: "auto",
     display: "flex",
     flexDirection: "column",
     gap: "8px",
     padding: "10px",
-    background: "#f8f8f8",
+    background: "#f5f5f5ff",
     borderRadius: "5px",
     marginBottom: "10px",
+    
   },
   message: {
     maxWidth: "70%",
